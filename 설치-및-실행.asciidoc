@@ -1,0 +1,15 @@
+* 서버 설정
+최신 logstash 사용 시 JAVA 8 이상 권장. (link:https://oss.navercorp.com/engineering/jdk-web-was[jdk-web-was OSS])
+----
+set_webapps.sh -jdk8 
+----
+
+* Elasticsearch 설치
+----
+wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.2.0.zip
+wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.2.0.zip.sha512
+shasum -a 512 -c elasticsearch-6.2.0.zip.sha512 
+unzip elasticsearch-6.2.0.zip
+ln -sfn elasticsearch-6.2.0 es
+cd es/
+----
